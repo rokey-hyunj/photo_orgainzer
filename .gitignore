@@ -1,0 +1,12 @@
+.env
+
+.dist/
+
+data/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.db
+logs/
